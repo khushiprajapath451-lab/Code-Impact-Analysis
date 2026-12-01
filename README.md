@@ -79,12 +79,3 @@ docker compose up --build -d
 
 ---
 
-## 5. Queries for SPOC Review
-
-1. **BRD & Jira Template Alignment:** What standard sections or formats do your Life & DI / Sales Illustration BRDs and Jira stories follow so we can fine-tune our requirement parser and prompts?
-2. **Target Tech Stack & Languages:** Which primary programming languages, frameworks, and insurance domain terms should our AST parser and dependency graph prioritize next?
-3. **Compliance & Security Guardrails:** Beyond leaked secrets and injection checks, are there organization-specific coding standards, PII/PHI checks, or calculation validations we should add to the deterministic rule engine?
-4. **LLM & Data Privacy Policy:** Our system already uses local embeddings (`all-MiniLM-L6-v2` + `ChromaDB`) for zero data leakage. For enterprise review, is an internal/Azure OpenAI endpoint mandatory over external Gemini/LLM APIs?
-5. **Jira & PR Automation Scope:** Should AI impact analyses and pre-review comments be posted automatically on incoming Jira/GitHub webhook events, or held for human approval first?
-6. **Audit & `Track` Requirements:** Beyond tracking user-submitted requirements, diffs, and AI reports under **Track**, are there specific audit fields, approval states, or export formats (CSV/PDF) you would expect?
-7. **Sample Data & Acceptance Criteria:** Could you share 1–2 sanitized sample BRDs or PR scenarios we can benchmark against, and let us know the key success criteria for final evaluation?
